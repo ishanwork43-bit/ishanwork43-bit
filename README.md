@@ -11,7 +11,7 @@ I enjoy building useful applications, learning how systems work, and taking proj
 | Project | What it does | Explore |
 | --- | --- | --- |
 | **SRBPS School Management Platform** | Bilingual production school website and private admissions platform with managed authentication, reporting and encrypted backups. | [Case study](https://github.com/ishanwork43-bit/SRBPS-School-Management-Case-Study) · [Website](https://srbpsnaharpur.com) |
-| **PadhAI** | Study companion with semantic document retrieval and optional AI-generated answers and quizzes. | [Repository](https://github.com/ishanwork43-bit/padhAI) · [Project site](https://padhai-ishan.netlify.app) |
+| **PadhAI** | Study companion with semantic document retrieval and optional AI-generated answers and quizzes. | [Repository](https://github.com/ishanwork43-bit/padhAI) · [Live demo](https://groq-preview--padhai-ishan.netlify.app/) |
 | **EvidenceDesk** | Document question answering with TF-IDF retrieval, source excerpts and optional LLM generation. | [Repository](https://github.com/ishanwork43-bit/evidencedesk) |
 | **Java DSA** | A growing collection of algorithm practice solutions for technical interviews. | [Repository](https://github.com/ishanwork43-bit/java-dsa-placement) |
 
